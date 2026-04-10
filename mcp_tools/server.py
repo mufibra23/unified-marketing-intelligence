@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from fastapi.testclient import TestClient
 from api.main import app
 
+import utils.transport
+import utils.session
 # Use TestClient for in-process calls (no need for running server)
 _client = TestClient(app)
 
